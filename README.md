@@ -1,3 +1,17 @@
+# Data engineering coursework: pipeline and analytics dashboard
+
+This repository is my coursework fork of [inno-se-toolkit/se-toolkit-lab-5](https://github.com/inno-se-toolkit/se-toolkit-lab-5), built around a Learning Management Service. The original assignment and learning material are preserved below.
+
+## Work to review
+
+- [Analytics endpoints — PR #4](https://github.com/AleksKornilov07/se-toolkit-lab-5/pull/4)
+- [Dashboard frontend — PR #6](https://github.com/AleksKornilov07/se-toolkit-lab-5/pull/6)
+- [Setup instructions](lab/tasks/setup-simple.md#lab-setup)
+
+This is a software and data engineering project. It does not report a trained ML model or research benchmark. The pull requests provide the review trail for changes in this fork; the assignment below describes the broader course requirements.
+
+---
+
 # Lab 5 — Data Pipeline & Analytics Dashboard
 
 The lab gets updated regularly, so do [sync your fork with the upstream](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line) from time to time.
